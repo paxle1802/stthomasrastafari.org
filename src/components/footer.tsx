@@ -5,8 +5,6 @@ const footerLinks = [
 ]
 
 export default function Footer() {
-  const year = new Date().getFullYear()
-
   return (
     <footer className="bg-forest px-6 py-12 text-white">
       <div className="mx-auto max-w-6xl">
