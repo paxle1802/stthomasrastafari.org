@@ -91,3 +91,7 @@ worktrees/
 
 # Generated OpenCode backup from scripts/generate-opencode.py --force
 .opencode.backup/
+
+# Organization identity documents (IRS 147C, CP-575, bank statements).
+# Public repo serving GitHub Pages — these must never be committed.
+documents/
